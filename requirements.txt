@@ -1,0 +1,34 @@
+# Web Crawler Requirements
+
+# HTTP client for async requests
+aiohttp>=3.8.0
+
+# HTML parsing
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# URL parsing and validation (built-in urllib is sufficient, but these provide enhanced features)
+# urllib3>=1.26.0  # Usually included with aiohttp
+
+# Database (SQLite is built-in, but this provides enhanced features)
+# Optional: For more advanced database features
+# aiosqlite>=0.17.0
+
+# Logging and utilities (mostly built-in)
+# Optional: For enhanced logging
+# colorlog>=6.6.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-asyncio>=0.20.0
+# pytest-cov>=4.0.0
+
+# Optional: For more advanced text processing
+# nltk>=3.7
+# textblob>=0.17.0
+
+# Optional: For advanced URL handling
+# yarl>=1.8.0  # Usually included with aiohttp
+
+# Optional: For performance monitoring
+# psutil>=5.9.0
